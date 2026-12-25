@@ -413,3 +413,7 @@ msgstr ""
 #. Found in changelog paragraph.
 msgid "Initial release."
 msgstr "初回リリース。"
+
+#. Found in changelog list item.
+msgid "Compatible with WordPress 7.2 and PHP 8.6."
+msgstr "WordPress 7.2と PHP 8.6に対応した。"
