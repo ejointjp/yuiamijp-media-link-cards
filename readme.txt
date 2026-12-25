@@ -3,7 +3,7 @@ Contributors: ejointjp
 Tags: block, apple, itunes, app store, affiliate
 Requires at least: 6.3
 Tested up to: 7.2
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -84,6 +84,9 @@ Common countries are available (JP, US, GB, CA, AU, SG, TH, IN, DE, FR, BR, etc.
 Run the link check from Settings -> Media Link Cards. Cards for items that are no longer available keep their title and artwork but lose their links and show a "No longer available" label, both on the front end and in the editor. Nothing is changed in your post content, and no automatic checks run in the background.
 
 == Changelog ==
+
+= 1.2.1 =
+* Compatible with WordPress 7.2 and PHP 8.6.
 
 = 1.2.0 =
 * Each content type (iPhone App, iPad App, Mac App, Book, Audiobook, Podcast, Music Track, Music Album, Music Video) is now its own item in the slash menu and the block inserter. Type `/iphone`, `/album` or `/books`, for example, and the block opens with that type already selected.
